@@ -9,6 +9,7 @@ Carrer de la Riera Blanca, 15–17, 08028. Tel. taller 93 449 25 36, mòbil 676 
 - Serveis i horari: anunci a AiYellow (sabater oficial FC Barcelona, reparació de calçat, duplicat de claus i comandaments, serralleria a domicili, fotocòpies, impressions, fax; dl–dv 9–14 i 16:30–20:30)
 - Google Maps: dissabte tancat (AiYellow deia dissabte 9:30–14:00)
 - Foto: claus i comandaments, de Google Maps
+- Transport (metro, bus i Bicing): parades d'OpenStreetMap; els minuts a peu són aproximats (80 m per minut)
 
 No s'ha inventat res: ni preus, ni horaris, ni opinions. El que falta surt a la web com a espai pendent o amb un enllaç per trucar.
 
@@ -19,6 +20,7 @@ No s'ha inventat res: ni preus, ni horaris, ni opinions. El que falta surt a la 
 - [ ] Si es pot dir «Sabater oficial del FC Barcelona» (marca registrada)
 - [ ] Fotos del taller
 - [ ] Avís legal i privacitat
+- [ ] Els consells (claus, comandaments i sabates) són informació general
 
 ## Com editar-la
 - El text és a `src/pagina.html`, amb les dues llengües juntes: `[[text en català||texto en castellano]]`.

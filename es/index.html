@@ -52,7 +52,7 @@ h2{font-size:clamp(2.1rem,5vw,3.6rem);line-height:.95}
 .check .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px);align-items:start}
 @media (max-width:900px){.check .wrap{grid-template-columns:1fr}}
 .check .lead{color:#4b525a}
-.check .eyebrow{color:#9a6c00}
+.check .eyebrow{color:#6e4c00}
 .steps{counter-reset:n;list-style:none;padding:0;margin:22px 0 0}
 .steps li{counter-increment:n;display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px solid #ddd5c4}
 .steps li::before{content:counter(n);font-family:var(--mono);font-weight:600;background:#151719;color:var(--accent);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;flex:none}
@@ -69,6 +69,20 @@ h2{font-size:clamp(2.1rem,5vw,3.6rem);line-height:.95}
 .tel{display:block;font-weight:900;font-stretch:118%;font-size:clamp(1.8rem,4vw,2.4rem);text-decoration:none;color:var(--accent);margin:4px 0}
 .map{filter:grayscale(.9) invert(.9) contrast(.9)}
 .foot{border-color:var(--line);color:var(--muted)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+@media (max-width:900px){.two-col{grid-template-columns:1fr}}
+.tipbox{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:28px}
+.tipbox h3{font-size:1.5rem;margin-bottom:16px;display:flex;gap:12px;align-items:center}
+.tipbox h3 svg{width:36px;height:36px;color:var(--accent);flex:none}
+.tipbox ol{list-style:none;padding:0;margin:0;counter-reset:k}
+.tipbox li{counter-increment:k;display:grid;grid-template-columns:40px 1fr;gap:2px 12px;padding:14px 0;border-top:1px dashed var(--line)}
+.tipbox li::before{content:counter(k,decimal-leading-zero);font-family:var(--mono);color:var(--accent);grid-row:span 2}
+.tipbox li b{color:#fff}
+.tipbox li span{color:#c5ccd3}
+.tr{background:var(--surface)}
+.tr .ic{background:var(--accent);color:var(--bg)}
+.ln.b{color:var(--ink)}
+.faq summary::after{color:var(--accent)}
 </style>
 </head>
 <body>
@@ -98,7 +112,7 @@ h2{font-size:clamp(2.1rem,5vw,3.6rem);line-height:.95}
       </div>
     </div>
     <div class="ph">
-      <img src="../img/claus.jpg" alt="Mandos de garaje y llaves duplicadas en el taller" width="1000" height="1000" fetchpriority="high">
+      <img src="../img/claus.jpg" alt="Mandos de garaje y llaves duplicadas en el taller" fetchpriority="high" width="1125" height="1426">
     </div>
   </div>
 </section>
@@ -184,6 +198,33 @@ h2{font-size:clamp(2.1rem,5vw,3.6rem);line-height:.95}
   </div>
 </section>
 
+<section id="consells">
+  <div class="wrap">
+    <span class="eyebrow">// Consejos del taller</span>
+    <h2>Para que la copia funcione a la primera</h2>
+    <div class="two-col">
+      <div class="tipbox reveal">
+        <h3><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="15" cy="24" r="9"/><path d="M24 24h20v6M38 24v5"/></svg>Llaves y mandos</h3>
+        <ol>
+          <li><b>Trae la original</b><span>Una llave que ya es copia de una copia arrastra el desgaste. Si puedes, trae la primera.</span></li>
+          <li><b>Haz una foto del mando por detrás</b><span>A menudo están la marca y el modelo. Con eso ya sabemos si lo podemos copiar.</span></li>
+          <li><b>Llaves de seguridad con tarjeta</b><span>Si tu llave tiene tarjeta de propiedad, tráela: muchas solo se pueden copiar con ella.</span></li>
+          <li><b>Prueba la copia en casa pronto</b><span>Si algo no gira fino, vuelve y la ajustamos.</span></li>
+        </ol>
+      </div>
+      <div class="tipbox reveal">
+        <h3><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 32c0-6 4-8 8-9l6-11h6l2 9c6 1 14 3 14 11v4H6z"/><path d="M6 36h36"/></svg>Tus zapatos</h3>
+        <ol>
+          <li><b>Tapas de tacón a tiempo</b><span>Cámbialas antes de que se gasten hasta el tacón: el arreglo es más sencillo.</span></li>
+          <li><b>Piel hidratada</b><span>Crema o cera de vez en cuando, y el cuero no se agrieta.</span></li>
+          <li><b>Secar al aire</b><span>Si se mojan, papel de periódico dentro y lejos del radiador.</span></li>
+          <li><b>Botas de fútbol</b><span>Quítales el barro después de cada partido y déjalas airearse.</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="horari">
   <div class="wrap">
     <span class="eyebrow">// Cuándo y dónde</span>
@@ -205,6 +246,32 @@ h2{font-size:clamp(2.1rem,5vw,3.6rem);line-height:.95}
       <div class="panel reveal" style="padding:0;overflow:hidden">
         <iframe class="map" style="border-radius:0;height:100%;min-height:320px" title="Mapa" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=2.1180%2C41.3741%2C2.1260%2C41.3790&amp;layer=mapnik&amp;marker=41.37650%2C2.12199"></iframe>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="arribar" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">// Cómo llegar</span>
+    <h2>Metro, bus y Bicing</h2>
+    <div class="transit" style="margin-top:26px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
+      <div class="tr reveal"><span class="ic">M</span><span class="t"><b>Collblanc</b><small><span class="ln l5">L5</span><span class="ln l9">L9 Sud</span></small></span><span class="min">≈ 4 min</span></div>
+      <div class="tr reveal"><span class="ic">BUS</span><span class="t"><b>Riera Blanca</b><small><span class="ln b">157</span><span class="ln b">M12</span><span class="ln b">V1</span><span class="ln b">52</span><span class="ln b">175</span><span class="ln b">54</span></small></span><span class="min">≈ 1 min</span></div>
+      <div class="tr reveal"><span class="ic">BICI</span><span class="t"><b>Bicing 353</b><small>Munné, 6</small></span><span class="min">≈ 2 min</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="narrow">
+    <span class="eyebrow">// Dudas</span>
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq" style="margin-top:22px">
+      <details><summary>¿Copiáis mandos de garaje?</summary><div class="a"><p>Sí, duplicamos mandos a distancia. Envíanos una foto por WhatsApp y te confirmamos si tenemos el modelo.</p></div></details>
+      <details><summary>¿Venís a casa si me he quedado fuera?</summary><div class="a"><p>Hacemos cerrajería a domicilio. Llama al taller (93 449 25 36) y te explicamos cómo lo hacemos.</p></div></details>
+      <details><summary>¿Arregláis botas de fútbol?</summary><div class="a"><p>Somos zapateros oficiales del FC Barcelona y arreglamos todo tipo de calzado. Tráelas y las miramos.</p></div></details>
+      <details><summary>¿Hacéis fotocopias?</summary><div class="a"><p>Sí: fotocopias, impresiones y fax.</p></div></details>
+      <details><summary>¿Cuándo abrís?</summary><div class="a"><p>De lunes a viernes, de 9:00 a 14:00 y de 16:30 a 20:30.</p></div></details>
     </div>
   </div>
 </section>
